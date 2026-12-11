@@ -1,0 +1,4 @@
+openai>=3.0
+pytest>=9.0
+pytest-html>=4.0
+pyyaml>=6.0
