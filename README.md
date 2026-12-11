@@ -1,5 +1,5 @@
 # LLM 应用自动化测试与评测
-
+![tests](https://github.com/lihongbo-sdet/llm-app-testing/actions/workflows/ci.yml/badge.svg)
 用 Pytest 对 LLM 应用做回归测试：YAML 管理 21 条用例，规则断言判定，
 输出通过率、平均耗时、token 成本与 HTML 报告。
 
